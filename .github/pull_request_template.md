@@ -32,3 +32,5 @@
 - [ ] Mechanic claims backed by a validated source
 - [ ] Frontmatter valid, referenced files exist, `assets/context.json` parses and stays clean
 - [ ] Diff read line by line; every line serves the title
+- [ ] Writing passes the standard: short, direct, essential, concrete; every line changes behavior
+- [ ] No AI-text tells: inflated importance, "not X, but Y", formulaic structure, vague source, em dash, bold labels, emoji markers, chatbot residue

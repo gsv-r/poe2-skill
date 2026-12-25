@@ -27,6 +27,19 @@ Accepted: a change that makes the agent act better in a real player situation, p
 
 Not accepted: personal preference, dated prices or meta, generic advice, a rule repeated in a second file, or a mechanic claim without a validated source.
 
+## Writing
+
+Skill text is read by an agent mid-game: short, direct, essential, no detour. Concrete fact over generic claim. Every line must change behavior; a line that only sounds good is cut.
+
+Not accepted, however correct it looks:
+
+- Inflated importance, empty praise, ready-made conclusion, formulaic structure.
+- "Not X, but Y" contrasts, shallow gerund analysis, clusters of AI vocabulary.
+- Vague sources, invented citations, chatbot residue, placeholders.
+- Em dashes, curly quotes, bold labels, excess bold, emoji markers, useless tables.
+
+Write it plain, then cut it again. If a sentence survives only because it sounds polished, it goes.
+
 ## Editing and commits
 
 - A rule lives in one file; others point to it. Duplication is a bug.
