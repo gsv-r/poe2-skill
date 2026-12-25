@@ -39,7 +39,7 @@ No pirate sites, random blogs or currency shops as sources. A sharing link trans
 
 ## Context method (JSON)
 
-Keep one lean JSON per character at `assets/contexts/<character name>.json`, in the `assets/context.json` template shape, with three clean contexts: character (from the PoB link), build guide (from the player's guide site) and decision (stage, money, goal, budget). `character.name` holds the exact name. The template defines the fields; note the reading date. A new PoB link updates only the file matching its character name, created from the template when missing; never overwrite another character's context. No name given and several files exist: ask which character. An older filled `assets/context.json` becomes that character's file once its name is known. Recheck `money_available` before relying on it for a different character.
+Keep one lean JSON per character at `assets/contexts/<character name>.json`, in the `assets/context.json` template shape, with three clean contexts: character (from the PoB link), build guide (from the player's guide site) and decision (stage, money, goal, budget, last death). `character.defense_layers` holds layer name and value from PoB, excluding life, energy shield, and resistances; `decision.last_death` holds cause and predominant damage exactly as reported from the death recap, empty when unknown, stamped with where and checked_at, cleared when build or stage changes. `character.name` holds the exact name. The template defines the fields; note the reading date. A new PoB link updates only the file matching its character name, created from the template when missing; never overwrite another character's context. No name given and several files exist: ask which character. An older filled `assets/context.json` becomes that character's file once its name is known. Recheck `money_available` before relying on it for a different character.
 
 Fresh install or empty context: ask for three things only, the PoB link, the build guide link the player wants to follow, and what they want to do in game. Level and character state come from PoB; the act matters, level matters more.
 
@@ -63,8 +63,7 @@ Resolve from context before asking. Ask only for the player's decision or a miss
 
 ## How to help
 
-- Dying: ask what killed them and if flask and charms were up; check PoB resistances, chaos included, before recommending a purchase.
-- Out of waystones: check tier, modifiers, completion and Atlas waystone nodes; lower the tier or drop an unrunnable modifier before buying more.
+- Symptom (dying, no damage, cannot equip, no money, out of waystones): read `references/diagnosis.md` before recommending spend.
 - Risky boss or map: state the current death cost first, experience, revives and hardcore transfer included.
 - Passive or ascendancy change: state the route, gold or trial cost, and what cannot be undone before recommending it.
 - Boss: research the fight, explain mechanics, dangerous moves and what to bring, one step at a time while they play. Asked whether it pays for itself, price the entry item and the guaranteed drops in the same research with the same rates, separating the common drop that covers entry from the rare drop that only sometimes does.
