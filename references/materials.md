@@ -42,8 +42,6 @@ Activate before the click; it applies to the next compatible use.
 - Light: Annulment removes only the desecrated mod. Abyssal Echoes: one reroll when revealing.
 - Putrefaction: replaces all mods with desecrated ones and corrupts.
 
-Each control makes the step more expensive. Compare the price of the control with the price of repeating without it.
-
 ## Order that protects the wallet
 
 1. A rune or material that changes the mod pool or the mod limit goes in before them, if the plan depends on it; check first whether it can be removed.

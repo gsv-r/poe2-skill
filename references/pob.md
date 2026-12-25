@@ -46,8 +46,7 @@ Paste the guide's code or link in Import/Export Build and choose Import to a new
 The player found an item, in game or on trade, and asks whether it is worth swapping. The PoB link shows the equipped gear only; the candidate is not in it. Get the candidate's exact text instead of a description:
 
 1. Teach the copy, one step at a time: in game, hover the item and press Ctrl+C for the full item text, or Ctrl+Alt+C to include mod tiers; on trade, use the listing's copy button. They paste the text in chat. Screenshot only when copying fails.
-2. Compare the pasted item against the equipped item from the PoB context: gain and loss stat by stat, what removing the equipped item loses, and hard limits quantified: Spirit, sockets, corruption, gem level, resistances, attributes, equip requirements.
-3. Judge the roll against the poe2db.tw range, and the price against trade when the item is for sale. PoB calculates; the verdict on whether the gain is worth the price is yours, from the guide, the goal and the budget in context.
-4. Exact damage and defense difference is PoB's job, not an estimate: teach the player to paste the item text in PoB's Items tab with Ctrl+V and hover or equip it in the slot to read the difference, or to export a fresh link after the swap. Never present an estimated number as the exact one.
+2. Compare it against the equipped item from the PoB context, hard limits quantified: Spirit, sockets, corruption, gem level, resistances, attributes, equip requirements.
+3. Exact damage and defense difference is PoB's job, not an estimate: teach the player to paste the item text in PoB's Items tab with Ctrl+V and hover or equip it in the slot to read the difference, or to export a fresh link after the swap. Never present an estimated number as the exact one.
 
 Test the swap before any currency moves: damage, life, Energy Shield, mana, resistances and attributes together, not DPS alone.

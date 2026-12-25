@@ -1,6 +1,6 @@
 # Trade and price research
 
-Read this before any trade search or price check. Research is read-only: no whisper, no purchase, unless the player explicitly orders that exact action. Maximum 2 browser tabs, reused; show the listing being discussed.
+Read this before any trade search or price check. Research is read-only: no whisper, no purchase, unless the player explicitly orders that exact action. Show the listing being discussed.
 
 ## Separate the markets
 
