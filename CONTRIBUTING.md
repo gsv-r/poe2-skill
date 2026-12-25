@@ -45,8 +45,17 @@ Write it plain, then cut it again. If a sentence survives only because it sounds
 - A rule lives in one file; others point to it. Duplication is a bug.
 - Detail goes to `references/`. Every line must change behavior; cut the rest.
 - English, direct, concrete. Frontmatter valid: `name: poe2-skill`, description saying what and when.
-- One change per commit. Message: `type: short summary` (`feat`, `fix`, `refactor`, `docs`, `chore`, or area like `pob:` / `trade:`), matching the history.
-- Never commit a filled context, PoB link, screenshot or dated price. Read the diff first.
+- One change per commit. Never commit a filled context, PoB link, screenshot or dated price. Read the diff first.
+
+Commit message, same standard as the history:
+
+    type: short summary of the one change
+
+- Type: `feat` new rule or capability, `fix` wrong behavior, `refactor` same behavior with less or clearer text, `docs` repository text only, `chore` templates and housekeeping. An area prefix (`pob:`, `trade:`) replaces the type when the change is local to one reference.
+- Summary: lowercase, imperative, no final period, one line. It says what changed, not that something changed.
+- Body only when the why does not fit the summary: blank line, then the reason in plain sentences.
+
+Good, from this history: `refactor: one home per rule, CONFIG owns permissions, drop duplication`. Bad: `updates`, `fix stuff`, `WIP`, `feat: various improvements to the skill`.
 
 ## Keeping it current
 

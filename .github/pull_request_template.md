@@ -25,6 +25,7 @@
 ## Checklist
 
 - [ ] One thing only; unrelated changes are in their own pull request
+- [ ] Commits follow the standard: `type: short summary`, one change per commit
 - [ ] Helps any player, build and league; no personal preference
 - [ ] Core rules intact (CONTRIBUTING.md, "Rules that do not break")
 - [ ] Rule in exactly one place; duplication found was cut
