@@ -38,7 +38,7 @@ Read this before any trade search or price check. Permissions in `CONFIG.md`. Sh
 
 ## Scams and window safety
 
-- Price far below the market, pressure to trade fast, or a seller steering away from the agreed listing: stop and recheck the listing through `references/trade.md` search rules before any whisper.
+- Price far below the market, pressure to trade fast, or a seller steering away from the agreed listing: stop and recheck the listing with the search rules above before any whisper.
 - In the trade window, read item name, base, rolls, sockets, quantity, and currency amounts against the agreed listing before accepting; any change after the window opens means recheck everything, then accept or cancel.
 - Currency stacks: count the stack, never trust the icon alone; similar icons miscount.
 - Never pay outside the trade window, never drop items to prove funds, and never follow a link a seller sends to complete a trade.
