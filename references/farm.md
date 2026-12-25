@@ -1,6 +1,6 @@
 # Farm: compare before entering
 
-Compare farms the player can actually run, from context first: `decision.stage`, `decision.where`, `decision.money_available`, `decision.goal`, guide weakness, and what the build already clears without dying.
+Compare farms the player can actually run: `decision.stage`, `decision.where`, `decision.money_available`, `decision.goal`, guide weakness, and what the build already clears without dying.
 
 ## The comparison
 
