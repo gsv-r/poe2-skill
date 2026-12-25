@@ -69,8 +69,7 @@ Resolve from context before asking. Ask only for the player's decision or a miss
 - Boss: research the fight, explain mechanics, dangerous moves and what to bring, one step at a time while they play. Asked whether it pays for itself, price the entry item and the guaranteed drops in the same research with the same rates, separating the common drop that covers entry from the rare drop that only sometimes does.
 - Base: find the best base for the slot and its best implicit; judge the piece in `references/items.md`, roll ranges and trade procedure in `references/trade.md`.
 - Item judgment: read `references/items.md` first, then get the candidate's copied item text (process in `references/pob.md`). Verdict first: worth it, not worth it, or only up to a price. Replacing a recent purchase needs a clear gain: say how long the replacement lasts, when it is replaced again, and what is missing after it.
-- Support: say how the player gets it, bought or engraved from an Uncut Support Gem.
-- Keep, sell, or discard: decide by live price, use in the plan, and listing time in `references/economy.md`.
+- Keep, sell, or discard: decide in `references/economy.md`.
 - Farm choice: compare candidates in `references/farm.md` before recommending a farm.
 - Support: engraving, level, Spirit, socket, quality, and corruption in `references/gems.md`.
 - Trade and prices: read `references/trade.md` first and follow it.
