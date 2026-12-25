@@ -45,4 +45,4 @@ Each patch or league, recheck what ages: `references/materials.md`, `references/
 2. Add one thing at a time: one pull request, one behavior change, even if it touches several files. Unrelated changes wait for their own pull request.
 3. Smallest change that does the job; prefer cutting duplication over adding text.
 4. Verify: frontmatter valid, referenced files exist, `context.json` parses and stays clean, no personal or volatile data in the diff, touched rule in one place.
-5. Pull request against `main`: what behavior changes, for which player situation, and what you removed to pay for text added.
+5. Pull request against `main`, in the template structure: title `type: short summary` (same as the commit), then Proposal, Change, Behavior before and after, Evidence, Text cost, and the checklist fully checked. A pull request that skips the structure or leaves checklist items unchecked is not ready for review.

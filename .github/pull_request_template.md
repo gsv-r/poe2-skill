@@ -1,7 +1,34 @@
-One thing at a time: what behavior changes, and for which player situation?
+<!-- Title: type: short summary, same as the commit. One thing only.
+     Example: trade: warn upfront when an item is Currency Exchange only -->
 
-What was removed or shortened to pay for text added?
+## Proposal
 
-- [ ] Rule in exactly one place, no duplication
-- [ ] No personal or dated data
-- [ ] Core rules intact (see CONTRIBUTING.md)
+<!-- The player situation and the problem. What goes wrong today? -->
+
+## Change
+
+<!-- What changed, file by file. One behavior change, even across several files. -->
+
+## Behavior
+
+- Before:
+- After:
+
+## Evidence
+
+<!-- Validated source link, or the test you ran and its result. -->
+
+## Text cost
+
+<!-- Words added, words removed. Added text pays for itself. -->
+
+## Checklist
+
+- [ ] One thing only; unrelated changes are in their own pull request
+- [ ] Helps any player, build and league; no personal preference
+- [ ] Core rules intact (CONTRIBUTING.md, "Rules that do not break")
+- [ ] Rule in exactly one place; duplication found was cut
+- [ ] No personal or dated data; no filled context, PoB link or screenshot
+- [ ] Mechanic claims backed by a validated source
+- [ ] Frontmatter valid, referenced files exist, `assets/context.json` parses and stays clean
+- [ ] Diff read line by line; every line serves the title
