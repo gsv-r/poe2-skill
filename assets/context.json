@@ -8,6 +8,7 @@
     },
     "checked_at": "",
     "class": "",
+    "defense_layers": [],
     "energy_shield": 0,
     "gear": {
       "amulet": "",
@@ -48,6 +49,12 @@
     "budget": "",
     "checked_at": "",
     "goal": "",
+    "last_death": {
+      "cause": "",
+      "checked_at": "",
+      "predominant_damage_taken": "",
+      "where": ""
+    },
     "money_available": "",
     "spend_posture": "",
     "stage": "",
