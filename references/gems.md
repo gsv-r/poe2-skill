@@ -8,10 +8,9 @@ Say how the player gets the support, bought or engraved from an Uncut Support Ge
 
 ## Level against attribute
 
-Check requirement text against `character.attributes` and `character.level` before raising gem level or buying a leveled gem. A gem the character cannot equip is spend parked, not damage.
+Check requirement text against `character.attributes` and `character.level` before raising gem level or buying a leveled gem.
 
 ## Spirit, sockets, quality, corruption
 
 Compare Spirit reserved against `character.spirit_total` and `character.spirit_reserved` before adding a reservation. Socket, quality, and corruption are compared spending: price the route through `references/trade.md` and `references/materials.md` against buying finished, state what can be lost, wait for confirmation on an irreversible step.
 
-No per-build list, meta, or price lives here.
