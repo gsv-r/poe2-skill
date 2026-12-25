@@ -4,7 +4,7 @@ Teach one step at a time while the player does it.
 
 ## What PoB is
 
-Path of Building 2 is a free offline planner made by the community, not by GGG. It calculates damage and defense from tree, skills and items, and it is where almost every build guide is written.
+Path of Building 2 is a free offline planner made by the community, not by GGG. It calculates damage and defense from tree, skills and items.
 
 ## Install
 
@@ -33,7 +33,7 @@ Paste the guide's code or link in Import/Export Build and choose Import to a new
 ## Read the numbers
 
 - The side panel shows the numbers of the selected main skill. Wrong main skill, wrong numbers.
-- Configuration is the build author's assumptions, not fact. Inflated numbers almost always live there: check it before trusting DPS or defense.
+- Configuration is the build author's assumptions. Check it before trusting DPS or defense.
 - A modifier PoB does not support shows in red and is not in the calculation.
 - After a big patch PoB can lag behind the game. Check patch notes before recommending anything a patch may have changed.
 - A mod value can arrive as a range, not the exact roll. Never present a range as an exact roll.

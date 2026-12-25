@@ -13,7 +13,7 @@ Only transversal rules live in this skill. Prices, gear, level and budget are da
 
 ## Seeing the build: PoB link only
 
-The only way to see the player's build is the Path of Building link they generate: the most complete and fastest source, with gems, gear, life and everything the analysis needs.
+The only way to see the player's build is the Path of Building link they generate. It carries gems, gear, life and the numbers the analysis needs.
 
 Teach the player to use PoB and generate the link, one step at a time. Read `references/pob.md` whenever PoB itself is the topic: installing, importing, generating the link, reading numbers, or comparing items.
 
@@ -66,7 +66,7 @@ Resolve from context before asking. Ask only for the player's decision or a miss
 
 ## Crafting
 
-Craft starts from context, not from the recipe: what the player wants, stage, money, spend intent and farm return. Never push saving always; sometimes spending on the main item is right. Never push a blind slam when a deterministic route (essence, omen, desecration) reaches the target.
+Craft starts from context: what the player wants, stage, money, spend intent and farm return. Never push saving always; sometimes spending on the main item is right. Never push a blind slam when a deterministic route (essence, omen, desecration) reaches the target.
 
 1. Target item: base, minimum item level, required, bonus, acceptable and dead mods, equip requirements. No currency advice before the build and character are understood.
 2. Compare against buying finished; read `references/materials.md` for current materials.
