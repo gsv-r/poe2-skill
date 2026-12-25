@@ -61,6 +61,22 @@ Good, from this history: `refactor: one home per rule, CONFIG owns permissions, 
 
 Each patch or league, recheck what ages: `references/materials.md`, `references/trade.md` and the source list in `SKILL.md`, against the validated sources. One pull request per fix, same as any change.
 
+## Check a proposal first
+
+Before branching, point your agent at a current `main` checkout and paste this with your proposal:
+
+```text
+Check this proposal against this repository. Edit nothing; do not branch, commit, or open a pull request.
+
+Read CONTRIBUTING.md, AGENTS.md, SKILL.md, .github/pull_request_template.md, and every other file the proposal touches. Judge only by the repository rules: transversal for any player, build and league; no duplication and no core rule broken; mechanic claims backed by a validated source or a test; every line changes behavior; added text pays for itself.
+
+Reply with one verdict: fits, fits with changes, does not fit, or needs evidence. Name the exact file and place, any duplication or conflict, missing evidence, and any risk of wrong spending or crafting.
+
+When it fits, with or without changes, draft the pull request title and fields: Proposal, Change, Behavior before and after, Evidence, and Text cost, plus the checklist items still to verify after the edit. When it needs evidence, name the exact evidence needed. When it does not fit, give the smallest fix, or say why to stop.
+
+Proposal:
+```
+
 ## Workflow
 
 1. Fork, or branch from `main`, named after the change.
