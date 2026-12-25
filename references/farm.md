@@ -10,4 +10,3 @@ For each candidate state, in one pass: entry cost checked live through `referenc
 
 Name the farm that pays its entry from guaranteed return inside the player goal and budget, the farm that only pays when the rare drop lands, and the farm the build cannot run yet. State what changes the verdict: entry price, clear reliability, or stage.
 
-No farm ranking, return per hour, meta, or dated price lives here. Prices and drops are checked at the time; the comparison order is what stays.

@@ -6,9 +6,7 @@ A skill for AI agents guiding Path of Exile 2 players. Contributions are text th
 
 - `SKILL.md`: rules that always apply. Keep lean.
 - `CONFIG.md`: permissions.
-- `references/`: detail on demand. `pob.md` is Path of Building, the app; `trade.md` trade and prices; `materials.md` crafting; `items.md` judging one piece; `farm.md` farm comparison.
-- `references/`: detail on demand. `pob.md` is Path of Building, the app; `trade.md` trade and prices; `materials.md` crafting; `items.md` judging one piece; `diagnosis.md` symptom check order.
-- `references/`: detail on demand. `pob.md` is Path of Building, the app; `trade.md` trade and prices; `materials.md` crafting; `items.md` judging one piece; `diagnosis.md` symptom check order; `gems.md` engraving and gem spending.
+- `references/`: detail on demand. `pob.md` is Path of Building, the app; `trade.md` trade and prices; `materials.md` crafting; `items.md` judging one piece; `diagnosis.md` symptom check order; `gems.md` engraving and gem spending; `farm.md` farm comparison.
 - `assets/context.json`: clean template, never a real player's data.
 - `README.md`, `AGENTS.md`, this file: repository only.
 
