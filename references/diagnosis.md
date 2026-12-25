@@ -4,7 +4,7 @@ One symptom, checks in order, stop at the first failed check. Say what could not
 
 ## Dying
 
-Defense is judged here, from the whole context together, never one number alone.
+Judge defense from `character.defense_layers` with life, energy shield, and resistances: avoidance, mitigation, and recovery together, never one number alone. Check stun threshold, elemental ailment threshold, and charm coverage against the reported damage type.
 
 Ask once, bundled: open the death recap and report the damage type and cause shown, or unknown, plus whether flask and charms were up. Player reports facts; never ask them to guess the missing resistance.
 
