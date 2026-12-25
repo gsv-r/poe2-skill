@@ -1,0 +1,50 @@
+# Path of Building 2: teach it, read it
+
+Read this when PoB itself is the topic: installing, importing, generating the link, reading numbers, comparing items. Teach one step at a time while the player does it. Never control their PC; only the link they generate reaches you.
+
+## What PoB is
+
+Path of Building 2 is a free offline planner made by the community, not by GGG. It calculates damage and defense from tree, skills and items, and it is where almost every build guide is written. The PoE2 version is a separate program from the PoE1 one; a build from one does not open in the other.
+
+## Install
+
+Only from the releases page of the official repository, github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2. Never download it from a guide site.
+
+## Import the character into PoB
+
+1. Open the Import/Export Build tab.
+2. Under Character Import, click Authorize with Path of Exile and log in on the official site. The password is never asked in chat.
+3. Choose league and character, then import Passive Tree and Jewels and Items and Skills.
+
+PoB does not sync by itself: re-import after a big gear change, or the numbers describe an old character.
+
+## Generate the share link
+
+This is the link the player sends you; it is the only way you see their build.
+
+1. Select the real main skill and clean up the Configuration tab, so the shared numbers match the game.
+2. Open Import/Export Build. Under Build Sharing, click Generate.
+3. Choose pobb.in in the share menu, click Share, then Copy the link.
+
+Other share sites in PoB's own menu work the same way. A sharing link transports the build; it is not a source of truth.
+
+## Import a guide build
+
+Paste the guide's code or link in Import/Export Build and choose Import to a new build. Import to this build wipes the open build; reserve it for blank files. Import as comparison puts the guide beside the player's character.
+
+## Read the numbers
+
+- The side panel shows the numbers of the selected main skill. Wrong main skill, wrong numbers.
+- Configuration is the build author's assumptions, not fact. Inflated numbers almost always live there: check it before trusting DPS or defense.
+- A modifier PoB does not support shows in red and is not in the calculation.
+- After a big patch PoB can lag behind the game. Check patch notes before recommending anything a patch may have changed.
+- A mod value can arrive as a range, not the exact roll. Never present a range as an exact roll.
+- An import can duplicate an entry. Count a duplicate once, above all Spirit reservation.
+
+## Extract into the character context
+
+From the link, take: class, ascendancy, level, attributes, life, Energy Shield, mana, resistances, Spirit total and reserved, passive points allocated and planned, items per slot, gems with supports. Note the reading date.
+
+## Compare items before buying
+
+Test the swap in PoB before any currency moves: damage, life, Energy Shield, mana, resistances and attributes together, not DPS alone. Show gain and loss against the equipped item and what removing it loses.

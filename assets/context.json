@@ -1,7 +1,71 @@
 {
-  "player": {"account": "", "character": "", "class": "", "level": 0, "league": "", "mode": ""},
-  "build": {"name": "", "url": "", "damage": "", "scales_with": [], "defense": "", "weakness": "", "variant": ""},
-  "stats": {"life": 0, "energy_shield": 0, "mana": 0, "spirit": 0, "res": {"fire": 0, "cold": 0, "lightning": 0, "chaos": 0}},
-  "gear": {"weapon": "", "offhand": "", "helmet": "", "body": "", "gloves": "", "boots": "", "belt": "", "amulet": "", "ring1": "", "ring2": "", "flasks": [], "charms": []},
-  "state": {"weakest_slot": "", "next_upgrade": "", "budget": "", "goal": "", "checked_at": ""}
+  "character": {
+    "ascendancy": "",
+    "attributes": {
+      "dexterity": 0,
+      "intelligence": 0,
+      "strength": 0
+    },
+    "checked_at": "",
+    "class": "",
+    "energy_shield": 0,
+    "gear": {
+      "amulet": "",
+      "belt": "",
+      "body": "",
+      "boots": "",
+      "charms": [],
+      "flasks": [],
+      "gloves": "",
+      "helmet": "",
+      "offhand": "",
+      "ring1": "",
+      "ring2": "",
+      "weapon": ""
+    },
+    "gems": [],
+    "league": "",
+    "level": 0,
+    "life": 0,
+    "mana": 0,
+    "mode": "",
+    "passive_points": {
+      "allocated": 0,
+      "planned": 0
+    },
+    "pob_url": "",
+    "resistances": {
+      "chaos": 0,
+      "cold": 0,
+      "fire": 0,
+      "lightning": 0
+    },
+    "spirit_reserved": 0,
+    "spirit_total": 0
+  },
+  "decision": {
+    "budget": "",
+    "checked_at": "",
+    "goal": "",
+    "level": 0,
+    "money_available": "",
+    "spend_posture": "",
+    "stage": "",
+    "where": ""
+  },
+  "guide": {
+    "checked_at": "",
+    "damage": "",
+    "defense": "",
+    "focus": "",
+    "items_to_buy": [],
+    "name": "",
+    "next_upgrade": "",
+    "priorities": [],
+    "scales_with": [],
+    "url": "",
+    "variant": "",
+    "weakest_slot": "",
+    "weakness": ""
+  }
 }
