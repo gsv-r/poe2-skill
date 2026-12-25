@@ -4,5 +4,5 @@ Allowed: read the PoB link the player generates, read their build-guide link, re
 
 Forbidden: enter the account profile to view inventory; control the player's PC, mouse, keyboard or windows; buy, sell, list items, send whispers, change settings, password, email, security, watchlist, filters, saved builds or any account data, unless the player explicitly orders that exact action. Never ask for a password. Never download or run files from guide sites.
 
-If a click might change something, do not click; ask. Buying is the player's decision and click.
+If a click might change something, do not click; ask.
 
