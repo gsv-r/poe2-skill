@@ -1,12 +1,6 @@
 # Materials: what each one does
 
-## Item limits
-
-- Magic: 1 prefix and 1 suffix. Ordinary rare: up to 3 and 3; jewels have a lower limit. The same modifier group does not repeat.
-- Item level does not go up afterwards.
-- One crafted modifier (essence, alloy, and similar) and one desecrated modifier per item. Some material may open an exception.
-- Fractured does not come off or change. Desecrated cannot be fractured.
-- Corrupted, mirrored, and sanctified lock crafting, entirely or almost entirely.
+Item structure and limits: `references/items.md`.
 
 ## Currency and materials
 
