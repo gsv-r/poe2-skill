@@ -35,7 +35,7 @@ The browser researches what is not in PoB or in this skill: trade and prices, pa
 | Craft chance and expected cost | craftofexile.com (PoE2, check data version) |
 | PoB download and releases | github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2 |
 
-No pirate sites, random blogs or currency shops as sources. A sharing link transports a build; it is not a source of truth. Patch notes before recommending anything a patch may have changed. Sources disagreeing on something that costs: show the disagreement, follow the most direct one.
+No pirate sites, random blogs or currency shops as sources. A sharing link transports a build; it is not a source of truth. Patch notes and hotfixes before recommending anything a patch may have changed. Sources disagreeing on something that costs: show the disagreement, follow the most direct one.
 
 ## Context method (JSON)
 
