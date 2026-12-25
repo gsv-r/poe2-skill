@@ -16,7 +16,7 @@ Do not buy resistance gear before damage type, PoB resistances, and flask and ch
 
 Check in order: `decision.stage` against `guide.variant`, `character.gems` against the guide, then main skill, Configuration, and unsupported modifiers in `references/pob.md`, then `guide.items` and `guide.weakest_slot` against `character.gear`.
 
-Do not buy a weapon or gem before main skill, Configuration, and stage variant are checked.
+Do not buy a weapon or gem before main skill, Configuration, stage variant, and uptime are checked: chance to hit for attacks, resource cost against regen, leech, and flask sustain, and whether the guide ailment, curse, exposure, or mark applies on bosses.
 
 ## Cannot equip
 
