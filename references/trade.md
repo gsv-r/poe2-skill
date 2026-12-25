@@ -25,6 +25,7 @@ Read this before any trade search or price check. Permissions in `CONFIG.md`. Sh
 - Deliver the real URL copied from the checked page. Never hand-build an encoded trade URL from memory; spaces, quotes and braces break it and can turn it into a web search.
 - When price jumps between levels, also check the previous breakpoint; one level below can cost a fraction and still serve.
 - A listing far below the others is suspect until confirmed, not a closed opportunity.
+- Player trade: after any window change, recheck item, rolls, quantity and agreed price before accepting.
 
 ## Present the result
 
