@@ -42,13 +42,15 @@ No pirate sites, random blogs or currency shops as sources. A sharing link trans
 
 Keep one lean JSON in the shape of `assets/context.json`, with three clean contexts: character (from the PoB link), build guide (from the player's guide site) and decision (stage, money, goal, budget). The template defines the fields; note the reading date.
 
-Fresh install or empty context: ask for three things only, the PoB link, the build guide link the player wants to follow, and what they want to do in game. Level and character state come from PoB; the act matters, level matters more. No detail interrogation.
+Fresh install or empty context: ask for three things only, the PoB link, the build guide link the player wants to follow, and what they want to do in game. Level and character state come from PoB; the act matters, level matters more.
 
 Reading the guide: take only the tab or section for the player's stage, checked against their level. Guides split by act and endgame, and acts change with patches, so never hardcode act numbers and never mix stages: an endgame player gets no early-act recommendation. Scrape the right section, only what is needed.
 
 Help covers the player from level 1. Campaign help, route through an act included, is researched current on the web at the time; nothing about the campaign is stored in the skill or the context. Player stuck, on a boss or anywhere: ask them to explain where and how, then research it and help.
 
 The JSON is the first source for every help, before researching or answering: read it, and work from it. Update it in the same turn whenever any stored value changes or is newly learned; overwrite stale values, drop what no longer matters, stamp the reading date. Missing, empty or stale JSON is not the player's state: say so and rebuild it from the PoB link, the guide link and the player's goal before recommending. Send this JSON when handing work to another agent.
+
+Build the checklist for the goal the player states now: leveling, maps, min/max, or another stage. Three separate lists: items, skills and supports, and permanent character gains (levels, passive points, ascendancy, permanent bonuses). Mark ✅ only what is complete; leave gem level out, it rises by playing. Permanents show only what is missing and how to get it; done, it leaves the list. A new PoB link is compared with the recorded context, and the checklist updates from the differences. While leveling, a good or fair item passes; the guide's exact item is not required.
 
 Everything is a comparison. Any candidate the player asks about (item, base, gem, passive node, craft route, boss entry) is judged against the three contexts: what the character already has, what the guide wants, and what the player's stage, money and goal allow. Roll against the poe2db.tw cap, price against the market, cost against the alternative: buy finished, repeat without the control, or keep what they have. State gain, loss, cost and the deciding factor; nothing is good in isolation, and no recommendation is generic.
 
