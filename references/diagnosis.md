@@ -6,9 +6,9 @@ Read context first. One symptom, checks in order, stop at the first failed check
 
 Defense is judged here, from the whole context together, never one number alone.
 
-Ask once, bundled: open the death recap and report the damage type that hit most and the cause shown, or unknown, plus whether flask and charms were up. Player reports facts; never ask them to guess the missing resistance.
+Ask once, bundled: open the death recap and report the damage type and cause shown, or unknown, plus whether flask and charms were up. Player reports facts; never ask them to guess the missing resistance.
 
-Then read together: reported damage type, `character.resistances` chaos included against the floors rule in `SKILL.md`, `character.life`, `character.energy_shield`, flasks and charms in `character.gear`, `guide.defense`, `guide.weakness`, `decision.stage`, `decision.where`, `character.level`. Stage sets the target through the guide for that stage. Press C and read character panel values only when missing or stale in context and absent from the PoB link, named values in the same ask; build numbers still come from PoB.
+Then read together: reported damage type, `character.resistances` chaos included against the floors rule in `SKILL.md`, `character.life`, `character.energy_shield`, flasks and charms in `character.gear`, `guide.defense`, `guide.weakness`, `decision.stage`, `decision.where`, `character.level`. Stage sets the target through the guide for that stage. Without a PoB link, ask the player to open the character panel and report the resistance values exactly as shown, parentheses included, in the same ask; with a PoB link, build numbers come from PoB and a stale link is regenerated instead.
 
 Do not buy resistance gear before damage type, PoB resistances, and flask and charm state are known.
 
