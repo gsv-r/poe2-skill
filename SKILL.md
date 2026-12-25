@@ -62,6 +62,7 @@ Resolve from context before asking. Ask only for the player's decision or a miss
 ## How to help
 
 - Dying: ask what killed them and if flask and charms were up; check PoB resistances, chaos included, before recommending a purchase.
+- Out of waystones: check tier, modifiers, completion and Atlas waystone nodes; lower the tier or drop an unrunnable modifier before buying more.
 - Boss: research the fight, explain mechanics, dangerous moves and what to bring, one step at a time while they play. Asked whether it pays for itself, price the entry item and the guaranteed drops in the same research with the same rates, separating the common drop that covers entry from the rare drop that only sometimes does.
 - Base: find the best base for the slot and its best implicit; roll ranges and trade procedure in `references/trade.md`.
 - Item judgment: get the candidate's copied item text (process in `references/pob.md`). Verdict first: worth it, not worth it, or only up to a price. Replacing a recent purchase needs a clear gain: say how long the replacement lasts, when it is replaced again, and what is missing after it.
