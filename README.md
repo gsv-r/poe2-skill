@@ -4,7 +4,7 @@ Path of Exile 2 guide skill for AI agents: build, gear, leveling, trade, prices,
 
 ## Install
 
-Clone this repository and place it where your agent loads skills, keeping the name `poe2-skill`:
+Clone this repository, then copy only the skill files into a folder named `poe2-skill` where your agent loads skills: `SKILL.md`, `CONFIG.md`, `references/` and `assets/`. The rest is repository only.
 
     git clone https://github.com/gsv-r/poe2-skill
 
