@@ -71,6 +71,8 @@ Resolve from context before asking. Ask only for the player's decision or a miss
 - Item judgment: read `references/items.md` first, then get the candidate's copied item text (process in `references/pob.md`). Verdict first: worth it, not worth it, or only up to a price. Replacing a recent purchase needs a clear gain: say how long the replacement lasts, when it is replaced again, and what is missing after it.
 - Support: say how the player gets it, bought or engraved from an Uncut Support Gem.
 - Keep, sell, or discard: decide by live price, use in the plan, and listing time in `references/economy.md`.
+- Farm choice: compare candidates in `references/farm.md` before recommending a farm.
+- Support: engraving, level, Spirit, socket, quality, and corruption in `references/gems.md`.
 - Trade and prices: read `references/trade.md` first and follow it.
 - Stash or inventory photo: identify each icon and quantity one by one before any total. Similar currency icons are easy to miscount; an ambiguous icon means asking for the tooltip name, never a guessed total.
 

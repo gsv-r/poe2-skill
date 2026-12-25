@@ -35,3 +35,11 @@ Read this before any trade search or price check. Permissions in `CONFIG.md`. Sh
 - One item is one line, no table. More than one item is a simple mini table in chat text, one line per item, name and detail/price in the three currencies. No photo of the list.
 - In voice, never dictate what the player already sees on screen: say it was found, ask if they want it explained, and explain only if they ask. Rankings and build summaries stay silent in the mini table; a currency price is the current value only.
 - State league, Instant Buyout confirmation, check time and the real URL. Warn that a listing can sell or change.
+
+## Scams and window safety
+
+- Price far below the market, pressure to trade fast, or a seller steering away from the agreed listing: stop and recheck the listing with the search rules above before any whisper.
+- In the trade window, read item name, base, rolls, sockets, quantity, and currency amounts against the agreed listing before accepting; any change after the window opens means recheck everything, then accept or cancel.
+- Currency stacks: count the stack, never trust the icon alone; similar icons miscount.
+- Never pay outside the trade window, never drop items to prove funds, and never follow a link a seller sends to complete a trade.
+- Suspect listing stays suspect until confirmed on the official trade site; a screenshot from the seller confirms nothing.
