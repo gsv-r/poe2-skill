@@ -1,6 +1,6 @@
 # Diagnosis: symptom first, spend last
 
-Read context first. One symptom, checks in order, stop at the first failed check. Say what could not be checked. No purchase or craft recommendation until the checks pass or are marked unchecked.
+One symptom, checks in order, stop at the first failed check. Say what could not be checked. No purchase or craft recommendation until the checks pass or are marked unchecked.
 
 ## Dying
 
