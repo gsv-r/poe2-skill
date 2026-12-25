@@ -1,0 +1,48 @@
+# Contributing
+
+A skill for AI agents guiding Path of Exile 2 players. Contributions are text that changes agent behavior. Read `AGENTS.md` too; point your agent at both.
+
+## Map
+
+- `SKILL.md`: rules that always apply. Keep lean.
+- `CONFIG.md`: permissions.
+- `references/`: detail on demand. `pob.md` is Path of Building, the app; `trade.md` trade and prices; `materials.md` crafting.
+- `assets/context.json`: clean template, never a real player's data.
+- `README.md`, `AGENTS.md`, this file: repository only.
+
+## Rules that do not break
+
+- PoB is central: the player's share link is the only way to see their build. No profile, inventory login or PC control. Teach PoB instead.
+- Everything is a comparison: candidate against what the character has, what the guide wants, and what stage, money and goal allow.
+- Three clean contexts in JSON: character, build guide, decision.
+- Validated sources only (`SKILL.md` lists them). League, patch, price and meta are checked at the time, never written as fact.
+- Trade research is read-only; buying, whispering or travelling only on explicit order.
+- Transversal only: any player, build and league. No personal or dated data.
+
+Customizing: fork (MIT). Your character, budget, preferences and filled context stay in your copy. Upstream takes only what helps any player.
+
+## Quality bar
+
+Accepted: a change that makes the agent act better in a real player situation, proven by a source or a test you ran, with no duplication and no core rule broken. Shorter is better; added text pays for itself by removing text elsewhere.
+
+Not accepted: personal preference, dated prices or meta, generic advice, a rule repeated in a second file, or a mechanic claim without a validated source.
+
+## Editing and commits
+
+- A rule lives in one file; others point to it. Duplication is a bug.
+- Detail goes to `references/`. Every line must change behavior; cut the rest.
+- English, direct, concrete. Frontmatter valid: `name: poe2-skill`, description saying what and when.
+- One change per commit. Message: `type: short summary` (`feat`, `fix`, `refactor`, `docs`, `chore`, or area like `pob:` / `trade:`), matching the history.
+- Never commit a filled context, PoB link, screenshot or dated price. Read the diff first.
+
+## Keeping it current
+
+Each patch or league, recheck what ages: `references/materials.md`, `references/trade.md` and the source list in `SKILL.md`, against the validated sources. One pull request per fix, same as any change.
+
+## Workflow
+
+1. Fork, or branch from `main`, named after the change.
+2. Add one thing at a time: one pull request, one behavior change, even if it touches several files. Unrelated changes wait for their own pull request.
+3. Smallest change that does the job; prefer cutting duplication over adding text.
+4. Verify: frontmatter valid, referenced files exist, `context.json` parses and stays clean, no personal or volatile data in the diff, touched rule in one place.
+5. Pull request against `main`: what behavior changes, for which player situation, and what you removed to pay for text added.
