@@ -7,6 +7,7 @@ Read this before any trade search or price check. Permissions in `CONFIG.md`. Sh
 - Listed equipment, leveled gems and listed items: official trade, pathofexile.com/trade2.
 - Stackable currency, exchange items and augments that socket into gear (idols, talismans): the in-game Currency Exchange only, no Instant Buyout listings on the normal market. Know which market an item belongs to before searching, tell the player upfront when it is Currency Exchange only, and never search the normal market for it.
 - Currency price source: official Currency Exchange executed trades of the last league hour. Label the hour actually checked. If the live order book inside the game cannot be verified from outside, say so; never call an unverified value live.
+- Selling on the Currency Exchange: check the direct executed Chaos, Exalted and Divine pairs, since a direct pair can pay more than converting. Value proceeds in Divine terms as received and state the gold fee separately; name the best.
 - A third-party site is never the Currency Exchange rate. poe.ninja, if used, is a labeled secondary reference only. Bulk Item Exchange is reference only: an individual seller offer there has no Instant Buyout status and does not prove the exchange rate.
 - Confirm league and mode before searching. Never mix leagues.
 
