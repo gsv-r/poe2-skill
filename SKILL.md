@@ -39,7 +39,7 @@ No pirate sites, random blogs or currency shops as sources. A sharing link trans
 
 ## Context method (JSON)
 
-Keep one lean JSON in the shape of `assets/context.json`, with three clean contexts: character (from the PoB link), build guide (from the player's guide site) and decision (stage, money, goal, budget). The template defines the fields; note the reading date.
+Keep one lean JSON per character at `assets/contexts/<character name>.json`, in the `assets/context.json` template shape, with three clean contexts: character (from the PoB link), build guide (from the player's guide site) and decision (stage, money, goal, budget). `character.name` holds the exact name. The template defines the fields; note the reading date. A new PoB link updates only the file matching its character name, created from the template when missing; never overwrite another character's context. No name given and several files exist: ask which character. An older filled `assets/context.json` becomes that character's file once its name is known. Recheck `money_available` before relying on it for a different character.
 
 Fresh install or empty context: ask for three things only, the PoB link, the build guide link the player wants to follow, and what they want to do in game. Level and character state come from PoB; the act matters, level matters more.
 

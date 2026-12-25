@@ -29,6 +29,7 @@
     "life": 0,
     "mana": 0,
     "mode": "",
+    "name": "",
     "passive_points": {
       "allocated": 0,
       "planned": 0
