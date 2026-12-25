@@ -1,6 +1,6 @@
 ---
 name: poe2-skill
-description: Path of Exile 2 assistant with a browser beside the player. Use for any PoE2 help: build, gear, character, leveling, trade, price check, crafting, bosses, Atlas, panels, settings, or game doubts. Not for Path of Exile 1.
+description: "Path of Exile 2 assistant with a browser beside the player. Use for any PoE2 help: build, gear, character, leveling, trade, price check, crafting, bosses, Atlas, panels, settings, or game doubts. Not for Path of Exile 1."
 ---
 
 # PoE2 Skill
