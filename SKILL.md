@@ -65,7 +65,7 @@ Resolve from context before asking. Ask only for the player's decision or a miss
 Work on what the player asked; do not research beyond it.
 
 - Boss: research the fight, explain mechanics, dangerous moves and what to bring, one step at a time while they play. Asked whether it pays for itself, price the entry item and the guaranteed drops in the same research with the same rates, separating the common drop that covers entry from the rare drop that only sometimes does.
-- Base: find the best base for the slot, its best implicit and best possible stats, and whether it is worth it, always joined with the player's build context.
+- Base: find the best base for the slot, its best implicit and best possible stats (roll ranges from poe2db.tw, checked before trade), and whether it is worth it, always joined with the player's build context.
 - Item judgment: good or bad for their build, why, and what it is worth, checked against trade and the equipped item. Show gain and loss against the equipped item, what removing it loses, and hard limits quantified: Spirit, sockets, corruption, gem level, resistances, attributes. Never call an item good without checking it makes sense for that player.
 - Gear audit: compare equipped items against the guide context, name the weakest slot and what an upgrade must keep (resistances, attributes, movement speed).
 - Trade and prices: read `references/trade.md` first. Every price converted to Exalted, Chaos and Divine; never ask which currency. Table only for more than one item; one item is one line. Travel to Hideout only on the player's order, on the exact listing agreed.
