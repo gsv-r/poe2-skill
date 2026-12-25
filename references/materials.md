@@ -12,11 +12,11 @@
 
 | Material | Effect | Caution |
 |---|---|---|
-| Transmutation | Normal becomes Magic with 1 mod | came out bad, stop before investing |
+| Transmutation | Normal becomes Magic with 1 mod | |
 | Augmentation | +1 mod on a Magic item | |
 | Regal | Magic becomes rare, +1 mod | no way back to Magic |
 | Alchemy | Normal becomes rare with 4 mods | little control |
-| Exalted | +1 mod on a rare with an open slot | can spend the slot on a dead mod |
+| Exalted | +1 mod on a rare with an open slot | |
 | Chaos | removes 1 and adds 1 | can take the good one |
 | Annulment | removes 1 | can take the good one |
 | Divine | rerolls values within the tier | can make it worse |
@@ -25,7 +25,7 @@
 | Perfect or corrupted Essence | on a rare, removes 1 and adds the guaranteed one | random removal |
 | Bones (desecration) | hidden mod, chosen from options when revealed; the bone depends on the slot | a full item loses 1 mod |
 | Fracturing Orb | locks 1 random mod | requires a minimum number of fracturable mods; can lock the wrong one |
-| Vaal Orb | corrupts, unpredictable result | irreversible |
+| Vaal Orb | corrupts, unpredictable result | |
 | Orb of Chance | Normal base becomes a unique or is destroyed | a gamble |
 | Armourer's Scrap, Blacksmith's Whetstone, Catalyst | quality on armour, weapon, ring, or amulet | |
 | Artificer's Orb, Rune, Soul Core | socket and socketed bonus | some runes are bound to the socket |

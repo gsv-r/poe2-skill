@@ -1,6 +1,6 @@
 # Trade and price research
 
-Read this before any trade search or price check. Research is read-only: no whisper, no purchase, unless the player explicitly orders that exact action. Show the listing being discussed.
+Read this before any trade search or price check. Permissions in `CONFIG.md`. Show the listing being discussed.
 
 ## Separate the markets
 
@@ -12,7 +12,7 @@ Read this before any trade search or price check. Research is read-only: no whis
 
 ## Search listed items
 
-- Best possible, best roll or best implicit/suffix asked: check the item's full roll ranges on poe2db.tw first, every mod, before setting trade filters. Knowing one mod's maximum is not enough. Then search trade and judge each listing by how far each stat sits from its cap; trade shows listings and prices, poe2db defines what best possible means.
+- Best possible, best roll or best implicit/suffix asked: check the item's full roll ranges on poe2db.tw first, every mod, before setting trade filters. Knowing one mod's maximum is not enough. Then search trade; poe2db defines what best possible means.
 - Status: only Instant Buyout (`securable` in the trade query). Never substitute online-only: it hides offline Instant Buyout sellers and can shrink thousands of listings to a few.
 - Unique: search by the full unique name; base only to narrow. Searching the base alone returns every item on that base.
 - Rare or base: search by base type plus each requested stat as a minimum filter. Never search by the rare's generated name.
@@ -28,11 +28,9 @@ Read this before any trade search or price check. Research is read-only: no whis
 
 ## Present the result
 
-Presentation rules; the player can change the configurable parts, never the three-currency rule:
-
-- Cheapest valid option first. If the best value is another listing, show both and say which stat decided.
-- Every price shows all three base currencies: Exalted, Chaos and Divine, converted with the rates checked in the same research, shown once. A listing in Exalted still gets its Chaos and Divine equivalents; never ask which currency the player wants and never deliver a price in only one currency. This does not change in game, so it is fixed, not a preference.
+- Cheapest valid option first.
+- Every price in all three base currencies, Exalted, Chaos and Divine, converted with the rates checked in the same research and shown once. Fixed rule, not a preference.
 - Original listing price in **bold**, equivalents beside it.
 - One item is one line, no table. More than one item is a simple mini table in chat text, one line per item, name and detail/price in the three currencies. No photo of the list.
-- In voice, never dictate an item the player can already see on screen. Say only that it was found and is on their screen, and ask if they want it explained; explain the item only if they ask. The full ranking stays silent in the mini table, unmentioned and unread. A build summary in voice is the mini table only, not read aloud. A currency price in voice is the current value only, no volume count, no long explanation.
+- In voice, never dictate what the player already sees on screen: say it was found, ask if they want it explained, and explain only if they ask. Rankings and build summaries stay silent in the mini table; a currency price is the current value only.
 - State league, Instant Buyout confirmation, check time and the real URL. Warn that a listing can sell or change.

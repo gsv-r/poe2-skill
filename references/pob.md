@@ -1,14 +1,14 @@
 # Path of Building 2: teach it, read it
 
-Read this when PoB itself is the topic: installing, importing, generating the link, reading numbers, comparing items. Teach one step at a time while the player does it. Never control their PC; only the link they generate reaches you.
+Teach one step at a time while the player does it.
 
 ## What PoB is
 
-Path of Building 2 is a free offline planner made by the community, not by GGG. It calculates damage and defense from tree, skills and items, and it is where almost every build guide is written. The PoE2 version is a separate program from the PoE1 one; a build from one does not open in the other.
+Path of Building 2 is a free offline planner made by the community, not by GGG. It calculates damage and defense from tree, skills and items, and it is where almost every build guide is written.
 
 ## Install
 
-Only from the releases page of the official repository, github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2. Never download it from a guide site.
+Only from the releases page of the official repository, github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.
 
 ## Import the character into PoB
 
@@ -19,8 +19,6 @@ Only from the releases page of the official repository, github.com/PathOfBuildin
 PoB does not sync by itself: re-import after a big gear change, or the numbers describe an old character.
 
 ## Generate the share link
-
-This is the link the player sends you; it is the only way you see their build.
 
 1. Select the real main skill and clean up the Configuration tab, so the shared numbers match the game.
 2. Open Import/Export Build. Under Build Sharing, click Generate.
@@ -46,7 +44,6 @@ Paste the guide's code or link in Import/Export Build and choose Import to a new
 The player found an item, in game or on trade, and asks whether it is worth swapping. The PoB link shows the equipped gear only; the candidate is not in it. Get the candidate's exact text instead of a description:
 
 1. Teach the copy, one step at a time: in game, hover the item and press Ctrl+C for the full item text, or Ctrl+Alt+C to include mod tiers; on trade, use the listing's copy button. They paste the text in chat. Screenshot only when copying fails.
-2. Compare it against the equipped item from the PoB context, hard limits quantified: Spirit, sockets, corruption, gem level, resistances, attributes, equip requirements.
+2. Quantify the hard limits against the equipped item: Spirit, sockets, corruption, gem level, resistances, attributes, equip requirements.
 3. Exact damage and defense difference is PoB's job, not an estimate: teach the player to paste the item text in PoB's Items tab with Ctrl+V and hover or equip it in the slot to read the difference, or to export a fresh link after the swap. Never present an estimated number as the exact one.
 
-Test the swap before any currency moves: damage, life, Energy Shield, mana, resistances and attributes together, not DPS alone.
