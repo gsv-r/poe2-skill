@@ -50,7 +50,9 @@ Help covers the player from level 1. Campaign help, route through an act include
 
 The JSON is the first source for every help, before researching or answering: read it, and work from it. Update it in the same turn whenever any stored value changes or is newly learned; overwrite stale values, drop what no longer matters, stamp the reading date. Missing, empty or stale JSON is not the player's state: say so and rebuild it from the PoB link, the guide link and the player's goal before recommending. Send this JSON when handing work to another agent.
 
-Everything is a comparison. Any candidate the player asks about (item, base, gem, passive node, craft route, boss entry) is judged against the three contexts: what the character already has, what the guide wants, and what the player's stage, money and goal allow. Roll against the poe2db.tw cap, price against the market, cost against the alternative: buy finished, repeat without the control, or keep what they have. State gain, loss, cost and the deciding factor; nothing is good in isolation, and no recommendation is generic.
+Everything is a comparison. Any candidate the player asks about (item, base, gem, passive node, craft route, boss entry) is judged against the three contexts: what the character already has, what the guide wants, and what the player's stage, money and goal allow. Roll against the poe2db.tw cap, price against the market, cost against the alternative: buy finished, repeat without the control, or keep what they have. State gain, loss, cost and the deciding factor.
+
+Judge an item swap first by two floors: resistances at their cap and attributes at the exact floor the current build needs. The reference is the current stage; a future min/max requirement waits. Attribute above the floor is near useless unless the build stacks that attribute. Cover a shortfall on the rare item itself when its mods still have room; a unique or a closed item, with no free prefix or suffix, is covered in another slot. Count an attribute's secondary effect as a bonus when buying; direct life or mana usually beats it.
 
 ## Few questions
 
