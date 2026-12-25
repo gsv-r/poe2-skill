@@ -26,7 +26,7 @@ This is the link the player sends you; it is the only way you see their build.
 2. Open Import/Export Build. Under Build Sharing, click Generate.
 3. Choose pobb.in in the share menu, click Share, then Copy the link.
 
-Other share sites in PoB's own menu work the same way. A sharing link transports the build; it is not a source of truth.
+Other share sites in PoB's own menu work the same way.
 
 ## Import a guide build
 
@@ -40,10 +40,6 @@ Paste the guide's code or link in Import/Export Build and choose Import to a new
 - After a big patch PoB can lag behind the game. Check patch notes before recommending anything a patch may have changed.
 - A mod value can arrive as a range, not the exact roll. Never present a range as an exact roll.
 - An import can duplicate an entry. Count a duplicate once, above all Spirit reservation.
-
-## Extract into the character context
-
-From the link, take: class, ascendancy, level, attributes, life, Energy Shield, mana, resistances, Spirit total and reserved, passive points allocated and planned, items per slot, gems with supports. Note the reading date.
 
 ## Compare items before buying
 

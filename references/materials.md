@@ -44,10 +44,6 @@ Activate before the click; it applies to the next compatible use.
 
 Each control makes the step more expensive. Compare the price of the control with the price of repeating without it.
 
-## Postures, from cheapest to get wrong to most expensive
-
-Improving (fills an open slot), fixing (risks a good mod), gambling (Vaal, Chance, Fracturing, Putrefaction: risks the item or its potential).
-
 ## Order that protects the wallet
 
 1. A rune or material that changes the mod pool or the mod limit goes in before them, if the plan depends on it; check first whether it can be removed.

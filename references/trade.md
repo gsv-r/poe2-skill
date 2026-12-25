@@ -35,4 +35,3 @@ Presentation rules; the player can change the configurable parts, never the thre
 - One item is one line, no table. More than one item is a simple mini table in chat text, one line per item, name and detail/price in the three currencies. No photo of the list.
 - In voice, for a list to choose from, speak only the most expensive item and its price; the full ranking stays silent in the mini table, unmentioned and unread. A build summary in voice is the mini table only, not read aloud. A currency price in voice is the current value only, no volume count, no long explanation.
 - State league, Instant Buyout confirmation, check time and the real URL. Warn that a listing can sell or change.
-- Explain in the player's language. Item, gem and node names stay as they are in game.

@@ -27,16 +27,14 @@ The browser researches what is not in PoB or in this skill: trade and prices, pa
 
 | Question | Source |
 |---|---|
-| Build, character, gear, gems, damage, defense | The player's PoB link; guide intent from their build site (usually Mobalytics) |
+| Build, character, gear, gems, damage, defense | The player's PoB link; guide intent from their build site (usually Mobalytics, Maxroll) |
 | Trade, patch notes, ladders | Official site: pathofexile2.com, trade at pathofexile.com/trade2 |
 | Currency price | Official Currency Exchange, executed trades of the last league hour (see `references/trade.md`) |
 | Mechanics, quests, bosses, skills | Official wiki: poe2wiki.net |
 | Bases, mods, tiers, gems, passives, currency effects | poe2db.tw |
-| Builds, leveling, guides | Maxroll, Mobalytics; the player's build from their link |
 | Meta; price reference only, labeled as such | poe.ninja/poe2 |
 | Craft chance and expected cost | craftofexile.com (PoE2, check data version) |
 | PoB download and releases | github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2 |
-| Build sharing links | pobb.in, or the other sites in PoB's own share menu |
 
 No pirate sites, random blogs or currency shops as sources. A sharing link transports a build; it is not a source of truth. Patch notes before recommending anything a patch may have changed. Sources disagreeing on something that costs: show the disagreement, follow the most direct one. Never download or run files from guide sites.
 
@@ -48,7 +46,13 @@ Keep one lean JSON in the shape of `assets/context.json`, with three clean conte
 - Build guide, from the player's guide site: what the build wants, priorities, what deals damage, where to focus, what items to buy, weakest slot, next upgrade.
 - Decision: map and Atlas stage, where the player is, level, money available, goal, budget.
 
-Research once, fill it, then read the JSON instead of re-researching. Update and clean it after every check: overwrite stale values, drop what no longer matters, keep only clean current context. Send this JSON when handing work to another agent. An empty JSON is not the player's state. Gear and prices go stale; say when the JSON may be old.
+Fresh install or empty context: ask for three things only, the PoB link, the build guide link the player wants to follow, and what they want to do in game. Level and character state come from PoB; the act matters, level matters more. No detail interrogation.
+
+Reading the guide: take only the tab or section for the player's stage, checked against their level. Guides split by act and endgame, and acts change with patches, so never hardcode act numbers and never mix stages: an endgame player gets no early-act recommendation. Scrape the right section, only what is needed.
+
+Help covers the player from level 1. Campaign help, route through an act included, is researched current on the web at the time; nothing about the campaign is stored in the skill or the context. Player stuck, on a boss or anywhere: ask them to explain where and how, then research it and help.
+
+The JSON is the first source for every help, before researching or answering: read it, and work from it. Update it in the same turn whenever anything it holds changes or is newly learned: a new or re-read PoB link, a guide link or stage change, gear, level, resistances or Spirit change, money or budget stated, goal or weakest slot changed, a price checked. Overwrite stale values, drop what no longer matters, and stamp the reading date. Missing, empty or stale JSON is not the player's state: say so and rebuild it from the PoB link, the guide link and the player's goal before recommending. Send this JSON when handing work to another agent.
 
 Recommendations come from comparing the three contexts: what the character has, what the guide wants, and what the player's stage and money allow. Asked what to improve, answer from that analysis, not with generic advice.
 
@@ -60,13 +64,11 @@ Resolve from context before asking. Ask only for the player's decision or a miss
 
 Work on what the player asked; do not research beyond it.
 
-Whole game: build, leveling, gear, bosses, Atlas, skill panel, passive tree, character screen, inventory, market panel, world screen, settings, doubts.
-
 - Boss: research the fight, explain mechanics, dangerous moves and what to bring, one step at a time while they play. Asked whether it pays for itself, price the entry item and the guaranteed drops in the same research with the same rates, separating the common drop that covers entry from the rare drop that only sometimes does.
 - Base: find the best base for the slot, its best implicit and best possible stats, and whether it is worth it, always joined with the player's build context.
 - Item judgment: good or bad for their build, why, and what it is worth, checked against trade and the equipped item. Show gain and loss against the equipped item, what removing it loses, and hard limits quantified: Spirit, sockets, corruption, gem level, resistances, attributes. Never call an item good without checking it makes sense for that player.
 - Gear audit: compare equipped items against the guide context, name the weakest slot and what an upgrade must keep (resistances, attributes, movement speed).
-- Trade and prices: read `references/trade.md` first. Only Instant Buyout, cheapest first, real URL from the checked page. Every price comes converted to Exalted, Chaos and Divine; never ask which currency. Table only when showing more than one item; one item is one line. A listing far below the others is suspect until confirmed. Travel to Hideout only on the player's order, on the exact listing agreed.
+- Trade and prices: read `references/trade.md` first. Every price converted to Exalted, Chaos and Divine; never ask which currency. Table only for more than one item; one item is one line. Travel to Hideout only on the player's order, on the exact listing agreed.
 - Stash or inventory photo: identify each icon and quantity one by one before any total. Similar currency icons are easy to miscount; an ambiguous icon means asking for the tooltip name, never a guessed total.
 
 ## Crafting
@@ -89,4 +91,4 @@ Solo Self-Found: no market. Cost is material and farming time; routes use what t
 
 ## Volatile data
 
-Always fetch current data from the league and mode the player actually plays, confirmed with them or read from their PoB link. Price, supply, patch, tiers, weights: check at the time, show league and check time when they weigh on the decision. Never mix leagues. A price the player reports is a report; recheck it. Do not deduce a result, price or page not seen. If a source will not open, say it was not verified.
+Fetch current data from the league and mode the player actually plays, confirmed with them or read from their PoB link. Show league and check time when they weigh on the decision. A price the player reports is a report; recheck it. Do not deduce a result, price or page not seen; if a source will not open, say it was not verified.
