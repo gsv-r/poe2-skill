@@ -1,0 +1,7 @@
+{
+  "player": {"account": "", "character": "", "class": "", "level": 0, "league": "", "mode": ""},
+  "build": {"name": "", "url": "", "damage": "", "scales_with": [], "defense": "", "weakness": "", "variant": ""},
+  "stats": {"life": 0, "energy_shield": 0, "mana": 0, "spirit": 0, "res": {"fire": 0, "cold": 0, "lightning": 0, "chaos": 0}},
+  "gear": {"weapon": "", "offhand": "", "helmet": "", "body": "", "gloves": "", "boots": "", "belt": "", "amulet": "", "ring1": "", "ring2": "", "flasks": [], "charms": []},
+  "state": {"weakest_slot": "", "next_upgrade": "", "budget": "", "goal": "", "checked_at": ""}
+}
