@@ -30,8 +30,7 @@ The browser researches what is not in PoB or in this skill: trade and prices, pa
 | Build, character, gear, gems, damage, defense | The player's PoB link; guide intent from their build site (usually Mobalytics, Maxroll) |
 | Trade, patch notes, ladders | Official site: pathofexile2.com, trade at pathofexile.com/trade2 |
 | Currency price | Official Currency Exchange (see `references/trade.md`) |
-| Mechanics, quests, bosses, skills | Official wiki: poe2wiki.net |
-| Bases, mods, tiers, gems, passives, currency effects | poe2db.tw |
+| Mechanics, quests, bosses, skills, bases, mods, tiers, gems, passives, currency effects | poe2db.tw first; poe2wiki.net only when poe2db does not cover it |
 | Meta; price reference only, labeled as such | poe.ninja/poe2 |
 | Craft chance and expected cost | craftofexile.com (PoE2, check data version) |
 | PoB download and releases | github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2 |
