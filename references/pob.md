@@ -30,6 +30,8 @@ Other share sites in PoB's own menu work the same way.
 
 Paste the guide's code or link in Import/Export Build and choose Import to a new build. Import to this build wipes the open build; reserve it for blank files. Import as comparison puts the guide beside the player's character.
 
+Build in game: export a .build file from Import/Export Build; load it through Build Planner.
+
 ## Read the numbers
 
 - The side panel shows the numbers of the selected main skill. Wrong main skill, wrong numbers.
