@@ -8,7 +8,7 @@ Read this before any trade search or price check. Permissions in `CONFIG.md`. Sh
 - Stackable currency, exchange items and augments that socket into gear (idols, talismans): the in-game Currency Exchange only, no Instant Buyout listings on the normal market. Know which market an item belongs to before searching, tell the player upfront when it is Currency Exchange only, and never search the normal market for it.
 - Currency price source: official Currency Exchange executed trades of the last league hour. Label the hour actually checked. If the live order book inside the game cannot be verified from outside, say so; never call an unverified value live.
 - A third-party site is never the Currency Exchange rate. poe.ninja, if used, is a labeled secondary reference only. Bulk Item Exchange is reference only: an individual seller offer there has no Instant Buyout status and does not prove the exchange rate.
-- Confirm league and mode before searching. Never mix leagues. Never reuse an old price from the conversation as the current price.
+- Confirm league and mode before searching. Never mix leagues.
 
 ## Search listed items
 
@@ -22,7 +22,6 @@ Read this before any trade search or price check. Permissions in `CONFIG.md`. Sh
 - Free socket: check the listing itself. A socket filter also catches a socket holding a rune; exclude listings with a `Bonded:` modifier before calling a socket free.
 - No result: relax one filter at a time, starting with the budget, and say exactly what was relaxed. Zero Instant Buyout is reported as zero; never widen the status in silence.
 - Rate limit or site block: stop and report. No retry loop, no status change to work around it.
-- Deliver the real URL copied from the checked page. Never hand-build an encoded trade URL from memory; spaces, quotes and braces break it and can turn it into a web search.
 - When price jumps between levels, also check the previous breakpoint; one level below can cost a fraction and still serve.
 - A listing far below the others is suspect until confirmed, not a closed opportunity.
 - Player trade: after any window change, recheck item, rolls, quantity and agreed price before accepting.
@@ -35,6 +34,10 @@ Read this before any trade search or price check. Permissions in `CONFIG.md`. Sh
 - One item is one line, no table. More than one item is a simple mini table in chat text, one line per item, name and detail/price in the three currencies. No photo of the list.
 - In voice, never dictate what the player already sees on screen: say it was found, ask if they want it explained, and explain only if they ask. Rankings and build summaries stay silent in the mini table; a currency price is the current value only.
 - State league, Instant Buyout confirmation, check time and the real URL. Warn that a listing can sell or change.
+
+## Saved searches
+
+Save every presented item search in `assets/contexts/<character name>.items.json`, created from the `assets/items.json` template. One entry per search: {"slot": "", "name": "", "base": "", "league": "", "mode": "", "stage": "", "status": "securable", "filters": [], "url": "", "checked_at": "", "results": []}. filters holds every filter as used, stat identifier and minimum plus non-stat filters like price cap, item level, rarity and sockets; url is the real search URL copied from the page, never hand-built; results holds the listings shown, cheapest first: {"name": "", "base": "", "key_mods": [], "price": {"amount": 0, "currency": ""}}. Resume by reopening url, or rebuilding the filters in the trade interface when the URL stops working and copying the new real URL; show the saved list with the presentation rules above. A saved or remembered price is a dated record, never the current price: recheck live before recommending, whispering or buying, then replace the entry matching slot, base and filters, with a new checked_at. Drop an entry when the item is bought, rejected, or the league or stage changes.
 
 ## Scams and window safety
 
