@@ -63,7 +63,8 @@ Ask only for the player's decision or a missing fact that changes the answer, on
 
 ## How to help
 
-- Symptom (dying, no damage, cannot equip, no money, out of waystones): read `references/diagnosis.md` before recommending spend.
+- Symptom (dying, no damage, cannot equip, no money): read `references/diagnosis.md` before recommending spend.
+- Atlas, Waystone, or Tablet: decide entry in `references/atlas.md` before farm return in `references/farm.md`.
 - Risky boss or map: state the current death cost first, experience, revives and hardcore transfer included.
 - Passive or ascendancy change: state the route, gold or trial cost, and what cannot be undone before recommending it.
 - Boss: research the fight, explain mechanics, dangerous moves and what to bring, one step at a time while they play. Asked whether it pays for itself, price the entry item and the guaranteed drops in the same research with the same rates, separating the common drop that covers entry from the rare drop that only sometimes does.

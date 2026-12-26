@@ -30,6 +30,3 @@ Recheck `decision.money_available`, `decision.budget`, `decision.spend_posture`,
 
 Do not buy the guide next upgrade or slam a craft before that comparison.
 
-## Out of waystones
-
-Check tier, modifiers, completion, and Atlas waystone nodes with `decision.where` and `decision.stage`. Lower the tier or drop an unrunnable modifier before buying more.
