@@ -21,3 +21,5 @@ Fractured is locked permanently, cannot be removed or altered. Desecrated cannot
 ## Verdict
 
 Shortfall, open side for the fix, no lock, item level enough: fixable here. Price the fix from `references/materials.md` and `references/trade.md`; compare buying finished. Closed, locked, or item level too low: fixable elsewhere or closed, and no fix cost that cannot happen. Exact difference belongs to PoB: `references/pob.md`.
+
+When reading the build, record its hard requirements: Spirit against reserved, four resistances as uncapped total against cap, attributes against floor, marked ✅ met, 🟨 raised but unmet, ❌ below. Life, energy shield, evasion, armour, mana and Ward stay information without fixed floor, mana also judged by main-skill sustain. Presenting a candidate, end with only changed requirements, current to after with delta, bold, then 'rest unchanged'; in voice say only what changed.
