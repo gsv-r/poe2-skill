@@ -16,7 +16,7 @@ Read this before any trade search or price check. Permissions in `CONFIG.md`. Sh
 - Best possible, best roll or best implicit/suffix asked: check the item's full roll ranges on poe2db.tw first, every mod, before setting trade filters. Knowing one mod's maximum is not enough. Then search trade; poe2db defines what best possible means.
 - Status: only Instant Buyout (`securable` in the trade query). Never substitute online-only: it hides offline Instant Buyout sellers and can shrink thousands of listings to a few.
 - Unique: search by the full unique name; base only to narrow. Searching the base alone returns every item on that base.
-- Rare or base: search by base type plus each requested stat as a minimum filter. Never search by the rare's generated name.
+- Rare or base: search each requested stat as a minimum on its total, implicit plus explicit; never lock to the obvious base before comparing a high explicit on another base. Never search by the rare's generated name.
 - Translate the request to the official English stat text and confirm the filter on the site. Never invent a stat identifier, price or roll.
 - Check exact spelling of item and gem before searching; a spelling error returns zero and looks like the item does not exist.
 - Separate categories, compare after, never mix: for example not corrupted; corrupted with 2 sockets; corrupted with a free socket.
