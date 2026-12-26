@@ -1,78 +1,79 @@
 {
+  "context_version": 2,
   "character": {
-    "ascendancy": "",
+    "ascendancy": null,
     "attributes": {
-      "dexterity": 0,
-      "intelligence": 0,
-      "strength": 0
+      "dexterity": null,
+      "intelligence": null,
+      "strength": null
     },
-    "checked_at": "",
-    "class": "",
-    "defense_layers": [],
-    "energy_shield": 0,
+    "checked_at": null,
+    "class": null,
+    "defense_layers": null,
+    "energy_shield": null,
     "gear": {
-      "amulet": "",
-      "belt": "",
-      "body": "",
-      "boots": "",
-      "charms": [],
-      "flasks": [],
-      "gloves": "",
-      "helmet": "",
-      "offhand": "",
-      "ring1": "",
-      "ring2": "",
-      "weapon": ""
+      "amulet": null,
+      "belt": null,
+      "body": null,
+      "boots": null,
+      "charms": null,
+      "flasks": null,
+      "gloves": null,
+      "helmet": null,
+      "offhand": null,
+      "ring1": null,
+      "ring2": null,
+      "weapon": null
     },
-    "gems": [],
-    "league": "",
-    "level": 0,
-    "life": 0,
-    "mana": 0,
-    "mode": "",
-    "name": "",
+    "gems": null,
+    "league": null,
+    "level": null,
+    "life": null,
+    "mana": null,
+    "mode": null,
+    "name": null,
     "passive_points": {
-      "allocated": 0,
-      "planned": 0
+      "allocated": null,
+      "planned": null
     },
-    "pob_url": "",
+    "pob_url": null,
     "resistances": {
-      "chaos": 0,
-      "cold": 0,
-      "fire": 0,
-      "lightning": 0
+      "chaos": null,
+      "cold": null,
+      "fire": null,
+      "lightning": null
     },
-    "spirit_reserved": 0,
-    "spirit_total": 0
+    "spirit_reserved": null,
+    "spirit_total": null
   },
   "decision": {
-    "budget": "",
-    "checked_at": "",
-    "goal": "",
+    "budget": null,
+    "checked_at": null,
+    "goal": null,
     "last_death": {
-      "cause": "",
-      "checked_at": "",
-      "predominant_damage_taken": "",
-      "where": ""
+      "cause": null,
+      "checked_at": null,
+      "predominant_damage_taken": null,
+      "where": null
     },
-    "money_available": "",
-    "spend_posture": "",
-    "stage": "",
-    "where": ""
+    "money_available": null,
+    "spend_posture": null,
+    "stage": null,
+    "where": null
   },
   "guide": {
-    "checked_at": "",
-    "damage": "",
-    "defense": "",
-    "focus": "",
-    "items": [],
-    "name": "",
-    "next_upgrade": "",
-    "priorities": [],
-    "scales_with": [],
-    "url": "",
-    "variant": "",
-    "weakest_slot": "",
-    "weakness": ""
+    "checked_at": null,
+    "damage": null,
+    "defense": null,
+    "focus": null,
+    "items": null,
+    "name": null,
+    "next_upgrade": null,
+    "priorities": null,
+    "scales_with": null,
+    "url": null,
+    "variant": null,
+    "weakest_slot": null,
+    "weakness": null
   }
 }
