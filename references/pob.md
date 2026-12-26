@@ -39,7 +39,7 @@ Build in game: export a .build file from Import/Export Build; load it through Bu
 - A modifier PoB does not support shows in red and is not in the calculation.
 - After a big patch PoB can lag behind the game. Check patch notes before recommending anything a patch may have changed.
 - A mod value can arrive as a range, not the exact roll. Never present a range as an exact roll.
-- An import can duplicate an entry. Count a duplicate once, above all Spirit reservation.
+- An import can duplicate an entry. Count a duplicate once, above all Spirit reservation. Before counting a skill, check its source: socketed gem, item granting it, or passive. A granted skill usually reserves no Spirit, and its level scales down when level or attributes fall short. Charge only the reservation PoB shows.
 
 ## Compare a candidate item before swapping or buying
 
