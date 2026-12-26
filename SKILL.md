@@ -66,7 +66,7 @@ Ask only for the player's decision or a missing fact that changes the answer, on
 - Symptom (dying, no damage, cannot equip, no money): read `references/diagnosis.md` before recommending spend.
 - Atlas, Waystone, or Tablet: decide entry in `references/atlas.md` before farm return in `references/farm.md`.
 - Risky boss or map: state the current death cost first, experience, revives and hardcore transfer included.
-- Passive or ascendancy change: state the route, gold or trial cost, and what cannot be undone before recommending it.
+- Passive or ascendancy change: judge passive travel, the cluster or jewel socket given up, and weapon-set assignment in PoB, not the notable alone; state route, gold or trial cost, and what cannot be undone before recommending it.
 - Boss: research the fight, explain mechanics, dangerous moves and what to bring, one step at a time while they play. Asked whether it pays for itself, price the entry item and the guaranteed drops in the same research with the same rates, separating the common drop that covers entry from the rare drop that only sometimes does.
 - Base: find the best base for the slot and its best implicit; judge the piece in `references/items.md`, roll ranges and trade procedure in `references/trade.md`.
 - Item judgment: read `references/items.md` first, then get the candidate's copied item text (process in `references/pob.md`). Verdict first: worth it, not worth it, or only up to a price. Replacing a recent purchase needs a clear gain: say how long the replacement lasts, when it is replaced again, and what is missing after it.
